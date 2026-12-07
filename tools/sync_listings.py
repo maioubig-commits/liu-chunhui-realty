@@ -373,10 +373,69 @@ def bigfun_title(s):
     return re.sub(r'[\W_]', '', s)
 
 
-def apply_bigfun(final, rows):
-    """總表物件 ↔ BigFun 物件一對一配對，由嚴到寬；回傳配對到的筆數。"""
-    if not rows:
-        return None  # 完全沒資料（首次就抓失敗）→ 維持原連結
+# 敦北民生加盟營業處（富麗欣）＝同一個閤心團隊，物件共通共同銷售（Leo 2026-12-07）
+PARTNER_URL = 'https://master1995.com.tw/view/MasterStoreObj.aspx?id=4758'
+PARTNER_CACHE = os.path.join(HERE, 'partner_cache.json')
+
+
+def parse_partner(html_text):
+    import html as html_mod
+    rows = []
+    for block in re.split(r'<div class="product ', html_text)[1:]:
+        key = re.search(r'HouseInfo\.aspx\?keyid=([A-Za-z0-9]+)', block)
+        title = re.search(r'<h3[^>]*>(.*?)</h3>', block, re.S)
+        place = re.search(r'label-danger"[^>]*>\s*([^<]+?)\s*</span>', block)
+        ping = re.search(r'坪數\s*:\s*<span[^>]*>\s*([\d.,]+)\s*</span>', block)
+        total = re.search(r'class="subtitle"[^>]*>\s*([\d.,]+)\s*</span>', block)
+        if not (key and title and ping and total):
+            continue
+        img = re.search(r'<img class="image_fade"[^>]*src="(https://[^"\']+)"', block)
+        town = re.search(r'[市縣](.{1,3}?[區鄉鎮市])', place.group(1)) if place else None
+        rows.append({'id': key.group(1), 'subject': html_mod.unescape(title.group(1)).strip(),
+                     'town': town.group(1) if town else '',
+                     'total': float(total.group(1).replace(',', '')),
+                     'ping': float(ping.group(1).replace(',', '')),
+                     'img': img.group(1) if img else '',
+                     'link': f'https://master1995.com.tw/view/HouseInfo.aspx?keyid={key.group(1)}'})
+    return rows
+
+
+def fetch_partner():
+    """抓敦北民生店全部物件（ASP.NET 分頁要用 postback）；失敗就沿用上次的快取。"""
+    import html as html_mod
+    import http.cookiejar
+    import urllib.parse
+    import urllib.request
+    old = json.load(open(PARTNER_CACHE, encoding='utf-8')) if os.path.exists(PARTNER_CACHE) else []
+    try:
+        opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+        opener.addheaders = [('User-Agent', 'Mozilla/5.0')]
+        page = opener.open(PARTNER_URL, timeout=30).read().decode('utf-8', 'ignore')
+        total = int(re.search(r'優質物件\s*(?:<[^>]+>\s*)*(\d+)', page).group(1))
+        rows = {r['id']: r for r in parse_partner(page)}
+        for n in range(2, 30):
+            if len(rows) >= total:
+                break
+            form = {k: html_mod.unescape(v) for k, v in re.findall(
+                r'<input type="hidden" name="(__[A-Z]+)"[^>]*value="([^"]*)"', page)}
+            # DataPager 的頁碼按鈕：目前這組頁碼裡第 n 頁是 ctl01$ctl0(n-1)
+            form.update(__EVENTTARGET=f'ListView1$DataPager1$ctl01$ctl{n - 1:02d}', __EVENTARGUMENT='')
+            page = opener.open(PARTNER_URL, urllib.parse.urlencode(form).encode(), timeout=30)\
+                .read().decode('utf-8', 'ignore')
+            before = len(rows)
+            rows.update({r['id']: r for r in parse_partner(page)})
+            if len(rows) == before:
+                break
+        if not rows or len(rows) < total * 0.9 or len(rows) < len(old) * 0.5:
+            raise ValueError(f'只抓到 {len(rows)}/{total} 筆')
+    except Exception as ex:
+        log(f'敦北民生店抓取失敗，沿用上次資料：{ex}')
+        return old
+    return sorted(rows.values(), key=lambda r: r['id'])
+
+
+def match_rows(final, rows, skip):
+    """總表物件 ↔ 網站物件一對一配對，由嚴到寬；skip 是已經配過的總表序號。"""
     same_title = lambda e, b: bigfun_title(b['subject']) == bigfun_title(e['title'])
     same_area = lambda e, b: abs(b['ping'] - e['area']) <= 0.05
     same_town = lambda e, b: b['town'] == e['district']
@@ -387,19 +446,31 @@ def apply_bigfun(final, rows):
     used, matched = set(), {}
     for rule in rules:
         for i, e in enumerate(final):
-            if i in matched:
+            if i in matched or i in skip:
                 continue
             cands = [b for b in rows if b['id'] not in used and rule(e, b)]
             if cands:
                 b = min(cands, key=lambda b: (abs(b['ping'] - e['area']), abs(b['total'] - e['price'])))
                 matched[i] = b
                 used.add(b['id'])
+    return matched
+
+
+def apply_links(final, bigfun, partner):
+    """連結與照片：BigFun（春暉自己的頁面）優先，沒有的再用敦北民生店；回傳兩邊配到的筆數。"""
+    if not bigfun:
+        return None  # 完全沒資料（首次就抓失敗）→ 維持原連結
+    own = match_rows(final, bigfun, set())
+    for b in own.values():
+        b['link'] = f"https://www.ibigfun.com/pages/house/{BIGFUN_MOBILE}/{b['id']}"
+    shared = match_rows(final, partner, set(own))
+    matched = {**own, **shared}
     for i, e in enumerate(final):
         b = matched.get(i)
-        e['link'] = f"https://www.ibigfun.com/pages/house/{BIGFUN_MOBILE}/{b['id']}" if b else ''
+        e['link'] = b['link'] if b else ''
         if b and b['img']:
             e['img'], e['badge'] = b['img'], ''
-    return len(matched)
+    return len(own), len(shared)
 
 
 # ---------- script.js 讀寫 ----------
@@ -485,10 +556,11 @@ def main():
     xlsx_hash = hashlib.md5(open(XLSX, 'rb').read()).hexdigest()
     state = json.load(open(STATE)) if os.path.exists(STATE) else {}
     bigfun = fetch_bigfun()
-    bigfun_hash = hashlib.md5(json.dumps(bigfun, ensure_ascii=False).encode()).hexdigest()
+    partner = fetch_partner()
+    bigfun_hash = hashlib.md5(json.dumps([bigfun, partner], ensure_ascii=False).encode()).hexdigest()
     if (not FORCE and state.get('xlsx_hash') == xlsx_hash
             and state.get('bigfun_hash') == bigfun_hash and state.get('published')):
-        return 0  # 總表和 BigFun 都沒變，安靜結束
+        return 0  # 總表和兩個網站都沒變，安靜結束
 
     js = open(SCRIPT_JS, encoding='utf-8').read()
     old = current_entries(js)
@@ -510,7 +582,7 @@ def main():
         log(f'總表讀取失敗，稍後重試：{ex}')
         return 1
     final, missing = build(master, cache)
-    linked = apply_bigfun(final, bigfun)
+    linked = apply_links(final, [dict(r) for r in bigfun], partner)
     missing = sum(1 for e in final if e['img'].startswith('data:'))
 
     # 安全閥：筆數暴增暴減多半是總表格式被動過，不要直接上線
@@ -525,7 +597,7 @@ def main():
     summary = f'{len(old)} → {len(final)} 筆（新增 {len(added)}、下架/調價 {len(removed)}、待補照片 {missing}）'
     log(summary)
     if linked is not None:
-        log(f'BigFun 物件 {len(bigfun)} 筆，官網配對到連結 {linked} 筆')
+        log(f'配到連結：BigFun {linked[0]}/{len(bigfun)} 筆、敦北民生店 {linked[1]}/{len(partner)} 筆')
     for t in added[:15]:
         log(f'  + {t}')
     for t in removed[:15]:
@@ -544,6 +616,7 @@ def main():
     open(SCRIPT_JS, 'w', encoding='utf-8').write(new_js)
     json.dump(cache, open(PHOTO_CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(bigfun, open(BIGFUN_CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(partner, open(PARTNER_CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     state.update(xlsx_hash=xlsx_hash, bigfun_hash=bigfun_hash, published=False, count=len(final))
     json.dump(state, open(STATE, 'w'), indent=1)
 
@@ -562,7 +635,7 @@ def main():
     finally:
         shutil.rmtree(pkg, ignore_errors=True)
 
-    run(['git', 'add', 'script.js', 'tools/photo_cache.json', 'tools/bigfun_cache.json'])
+    run(['git', 'add', 'script.js', 'tools/photo_cache.json', 'tools/bigfun_cache.json', 'tools/partner_cache.json'])
     if run(['git', 'diff', '--cached', '--quiet'], check=False).returncode != 0:
         run(['git', 'commit', '-m', f'自動同步買賣案件總表：{summary}\n\n'
              'Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>'])
