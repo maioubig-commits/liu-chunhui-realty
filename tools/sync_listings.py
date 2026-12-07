@@ -23,14 +23,16 @@ import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE)
-XLSX = '/Users/leo/Desktop/1.廣告/買賣案件總表.xlsx'
+XLSX = '/Volumes/閤心團隊銷售總表/買賣案件總表.xlsx'
 SCRIPT_JS = os.path.join(SITE, 'script.js')
 STATE = os.path.join(HERE, 'state.json')
 PHOTO_CACHE = os.path.join(HERE, 'photo_cache.json')
 LOG = os.path.join(HERE, 'sync.log')
 NETLIFY_SITE = '15b58d8f-8b0f-4d9b-8beb-b0c5c16bc591'
 DEPLOY_FILES = ['index.html', 'style.css', 'script.js', 'agent-photo.jpg', 'logo-emblem.mp4',
-                'line-qr.png', 'og-image.jpg', 'robots.txt', 'sitemap.xml']
+                'line-qr.png', 'og-image.jpg', 'robots.txt', 'sitemap.xml',
+                # 2026-11-13：LINE 官方帳號「筆記」自動回覆的電子書連結、Google OAuth 用的隱私權政策，漏傳會 404
+                'notes-house-for-children.pdf', 'privacy.html']
 # launchd 的 PATH 很精簡，補上 homebrew
 os.environ['PATH'] = '/opt/homebrew/bin:/usr/local/bin:' + os.environ.get('PATH', '')
 
@@ -320,6 +322,86 @@ def classify(r):
     return 'apartment'
 
 
+# ---------- 物件連結與照片：春暉的 BigFun 個人頁 ----------
+# 2026-12-07 Leo 指定：物件連結一律以這個頁面為準（https://www.ibigfun.com/pages/index/0927066512）。
+# 頁面上沒有的物件不放連結（舊連結多半已下架）；照片沒對到就沿用 photo_cache。
+BIGFUN_MOBILE = '0927066512'
+BIGFUN_CACHE = os.path.join(HERE, 'bigfun_cache.json')
+
+
+def fetch_bigfun():
+    """抓 BigFun 全部上架中物件；抓失敗或筆數異常少就沿用上次的快取。"""
+    import urllib.request
+    old = json.load(open(BIGFUN_CACHE, encoding='utf-8')) if os.path.exists(BIGFUN_CACHE) else []
+    rows, total = [], 0
+    try:
+        for page in range(1, 30):
+            url = (f'https://api.ibigfun.com/page/house?mobile={BIGFUN_MOBILE}'
+                   f'&is_show=1&sorts=price,asc&page={page}&limit=18')
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                data = json.load(resp)
+            total = data['total_records']
+            for r in data['data']:
+                rows.append({'id': r['id'], 'subject': r['subject'], 'town': r['town'],
+                             'total': r['total'] or 0, 'ping': r['total_ping'] or 0,
+                             'img': bigfun_img(r.get('list_img'))})
+            if not data['data'] or len(rows) >= total:
+                break
+        if not rows or len(rows) < total or len(rows) < len(old) * 0.5:
+            raise ValueError(f'只抓到 {len(rows)} 筆')
+    except Exception as ex:
+        log(f'BigFun 抓取失敗，沿用上次資料：{ex}')
+        return old
+    rows.sort(key=lambda r: r['id'])
+    return rows
+
+
+def bigfun_img(url):
+    """list_img 是 ibigfun 的轉址網址，拆出原始圖片網址。"""
+    import urllib.parse
+    if not url:
+        return ''
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+    url = q['l'][0] if '/Redirect' in url and 'l' in q else url
+    return url if url.startswith('https://') and "'" not in url else ''
+
+
+def bigfun_title(s):
+    s = unicodedata.normalize('NFKC', s)
+    s = re.sub(r'[【\[(]?(專任|專|獨家專任|獨家專賣|獨家)[】\])]', '', s)
+    return re.sub(r'[\W_]', '', s)
+
+
+def apply_bigfun(final, rows):
+    """總表物件 ↔ BigFun 物件一對一配對，由嚴到寬；回傳配對到的筆數。"""
+    if not rows:
+        return None  # 完全沒資料（首次就抓失敗）→ 維持原連結
+    same_title = lambda e, b: bigfun_title(b['subject']) == bigfun_title(e['title'])
+    same_area = lambda e, b: abs(b['ping'] - e['area']) <= 0.05
+    same_town = lambda e, b: b['town'] == e['district']
+    rules = [lambda e, b: same_title(e, b) and same_area(e, b),
+             lambda e, b: same_area(e, b) and same_town(e, b) and abs(b['total'] - e['price']) <= 1,
+             lambda e, b: same_title(e, b) and same_town(e, b),
+             lambda e, b: same_area(e, b) and same_town(e, b)]
+    used, matched = set(), {}
+    for rule in rules:
+        for i, e in enumerate(final):
+            if i in matched:
+                continue
+            cands = [b for b in rows if b['id'] not in used and rule(e, b)]
+            if cands:
+                b = min(cands, key=lambda b: (abs(b['ping'] - e['area']), abs(b['total'] - e['price'])))
+                matched[i] = b
+                used.add(b['id'])
+    for i, e in enumerate(final):
+        b = matched.get(i)
+        e['link'] = f"https://www.ibigfun.com/pages/house/{BIGFUN_MOBILE}/{b['id']}" if b else ''
+        if b and b['img']:
+            e['img'], e['badge'] = b['img'], ''
+    return len(matched)
+
+
 # ---------- script.js 讀寫 ----------
 ENTRY_RE = re.compile(
     r"\{ id: (\d+), type: '(\w+)', title: '((?:[^'\\]|\\.)*)', region: '([^']*)', (?:district: '[^']*', )?price: (\d+), "
@@ -402,8 +484,11 @@ def main():
         return 1
     xlsx_hash = hashlib.md5(open(XLSX, 'rb').read()).hexdigest()
     state = json.load(open(STATE)) if os.path.exists(STATE) else {}
-    if not FORCE and state.get('xlsx_hash') == xlsx_hash and state.get('published'):
-        return 0  # 沒變，安靜結束
+    bigfun = fetch_bigfun()
+    bigfun_hash = hashlib.md5(json.dumps(bigfun, ensure_ascii=False).encode()).hexdigest()
+    if (not FORCE and state.get('xlsx_hash') == xlsx_hash
+            and state.get('bigfun_hash') == bigfun_hash and state.get('published')):
+        return 0  # 總表和 BigFun 都沒變，安靜結束
 
     js = open(SCRIPT_JS, encoding='utf-8').read()
     old = current_entries(js)
@@ -425,6 +510,8 @@ def main():
         log(f'總表讀取失敗，稍後重試：{ex}')
         return 1
     final, missing = build(master, cache)
+    linked = apply_bigfun(final, bigfun)
+    missing = sum(1 for e in final if e['img'].startswith('data:'))
 
     # 安全閥：筆數暴增暴減多半是總表格式被動過，不要直接上線
     if len(final) < len(old) * 0.7 or len(final) > len(old) * 1.4:
@@ -437,6 +524,8 @@ def main():
     removed = [e['title'] for e in old if (norm(e['title']), e['price']) not in new_keys]
     summary = f'{len(old)} → {len(final)} 筆（新增 {len(added)}、下架/調價 {len(removed)}、待補照片 {missing}）'
     log(summary)
+    if linked is not None:
+        log(f'BigFun 物件 {len(bigfun)} 筆，官網配對到連結 {linked} 筆')
     for t in added[:15]:
         log(f'  + {t}')
     for t in removed[:15]:
@@ -454,7 +543,8 @@ def main():
 
     open(SCRIPT_JS, 'w', encoding='utf-8').write(new_js)
     json.dump(cache, open(PHOTO_CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    state.update(xlsx_hash=xlsx_hash, published=False, count=len(final))
+    json.dump(bigfun, open(BIGFUN_CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    state.update(xlsx_hash=xlsx_hash, bigfun_hash=bigfun_hash, published=False, count=len(final))
     json.dump(state, open(STATE, 'w'), indent=1)
 
     if NO_PUSH:
@@ -472,7 +562,7 @@ def main():
     finally:
         shutil.rmtree(pkg, ignore_errors=True)
 
-    run(['git', 'add', 'script.js', 'tools/photo_cache.json'])
+    run(['git', 'add', 'script.js', 'tools/photo_cache.json', 'tools/bigfun_cache.json'])
     if run(['git', 'diff', '--cached', '--quiet'], check=False).returncode != 0:
         run(['git', 'commit', '-m', f'自動同步買賣案件總表：{summary}\n\n'
              'Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>'])
