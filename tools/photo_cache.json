@@ -209,6 +209,13 @@
    "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA02405629105885061766a735f201748.jpg",
    "link": "https://www.ibigfun.com/pages/house/0927066512/27f005b5-5d5a-11f1-be8e-0a84bab091bd",
    "badge": ""
+  },
+  {
+   "type": "house",
+   "area": 30.84,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261903512593581986b0e840f78eef.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/f1366c01-ee96-11f1-b91b-0a84bab091bd",
+   "badge": ""
   }
  ],
  "中山晶華捷運美三房": [
@@ -407,6 +414,13 @@
    "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026003061498499087697c57029c6ca.jpg",
    "link": "https://www.ibigfun.com/pages/house/0927066512/2481822c-5d5a-11f1-be8e-0a84bab091bd",
    "badge": ""
+  },
+  {
+   "type": "house",
+   "area": 29.91,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026003065445937706ab3a50f1db8b.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/2481822c-5d5a-11f1-be8e-0a84bab091bd",
+   "badge": ""
   }
  ],
  "翔譽愛力露臺景觀帝王戶": [
@@ -531,6 +545,13 @@
    "type": "apartment",
    "area": 47.4,
    "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA02546484786585600692404d736bc9.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/25e09c8d-5d5a-11f1-be8e-0a84bab091bd",
+   "badge": ""
+  },
+  {
+   "type": "apartment",
+   "area": 47.4,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA025464847175933136a86ba73b281f.jpg",
    "link": "https://www.ibigfun.com/pages/house/0927066512/25e09c8d-5d5a-11f1-be8e-0a84bab091bd",
    "badge": ""
   }
@@ -775,6 +796,330 @@
    "area": 197.07,
    "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA021791721282888616624d244599686.jpg",
    "link": "https://www.ibigfun.com/pages/house/0927066512/286c6542-5d5a-11f1-be8e-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "低總價新光民生店面": [
+  {
+   "type": "office",
+   "area": 9.77,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0260392119233039096a8d2fda029eb.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/22db15fd-a0cb-11f1-ae2d-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "獨家專賣民生社區小資宅": [
+  {
+   "type": "apartment",
+   "area": 7.55,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA02550999143228586ac84ca2e64af.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/e236ece7-c426-11f1-8e16-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "中山晶華高樓低總價二房": [
+  {
+   "type": "office",
+   "area": 13.16,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190245967797046ad9d7315b686.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/4aa8c6f3-cece-11f1-8ae9-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "三星千坪美農地清幽慢活好規劃": [
+  {
+   "type": "apartment",
+   "area": 1361.63,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA125139538430160266af412387df07.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/846f9cd1-de16-11f1-9ab3-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "大湖山莊捷運溫馨二房": [
+  {
+   "type": "apartment",
+   "area": 19.47,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0255099417531227586a1e7d20eded0.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/3afdab46-e204-11f1-a9c2-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "晴光低總價捷運美二房": [
+  {
+   "type": "apartment",
+   "area": 15.65,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026039122286194286ad867b511693.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/cf599014-cdd1-11f1-a726-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "捷運低總價電梯二房": [
+  {
+   "type": "apartment",
+   "area": 16.64,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261903338067696af43215c5f97.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/845d0e1e-de16-11f1-9ab3-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "捷運六張犁文普高樓純辦+車位": [
+  {
+   "type": "office",
+   "area": 21.5,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026039086733079086b03fcd843755.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/0ce3de9a-eaa8-11f1-b91b-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "愛琴海電梯二房": [
+  {
+   "type": "apartment",
+   "area": 21.56,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0254650510912482146aec22c60a4d9.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/28bccdc9-d95f-11f1-83bb-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "信義世貿高CP值辦公室": [
+  {
+   "type": "office",
+   "area": 29.59,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261903716516226376b0531d219e85.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/7c6eea43-e84d-11f1-b91b-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "獨家專賣敦化介壽捷運景觀宅": [
+  {
+   "type": "apartment",
+   "area": 23.66,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0255100018761972226abf2746e76d7.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/ee19b3fd-bf16-11f1-bb0a-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "民生國中黃金三樓": [
+  {
+   "type": "house",
+   "area": 28.43,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0240670111984689876aed8fe01f2a4.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/e9e010ff-da27-11f1-83bb-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "富錦綠茵幸福三房": [
+  {
+   "type": "house",
+   "area": 24.732,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0260030298577495669afb7f071643.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/edbb64c5-bccb-11f1-bb0a-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "撫遠街美妝一樓": [
+  {
+   "type": "house",
+   "area": 27.15,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261900611350953266ab3833264b86.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/4a56d83a-b73d-11f1-a966-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "民生國中美寓3樓": [
+  {
+   "type": "house",
+   "area": 40.03,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261900814410782456afe9a64c7d69.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/3f061c35-e528-11f1-a9c2-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "捷運六張犁文普景觀純辦+車位": [
+  {
+   "type": "office",
+   "area": 30.65,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190265174980796b0d1360e5b17.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/cf72e354-ed03-11f1-b91b-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "民權國小靜巷美寓": [
+  {
+   "type": "house",
+   "area": 38.64,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA024737378079290567f795dc52cdf.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/d1d2158f-96bf-11f1-92cf-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "民生公園黃金三樓": [
+  {
+   "type": "house",
+   "area": 34.47,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261900220756081126a95464ab5ceb.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/f38e2b79-c294-11f1-8e16-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "超激推！精選大安雙捷富貴美妝宅": [
+  {
+   "type": "office",
+   "area": 28.4,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0260391410149764886ad72d8b10e4f.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/3584a50f-cd07-11f1-a726-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "南方莊園景觀2房+車位": [
+  {
+   "type": "apartment",
+   "area": 36.94,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0260392015501901866ac34b98b0988.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/e53724c1-c102-11f1-8e16-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "獨家專任公教區講究質感二樓": [
+  {
+   "type": "house",
+   "area": 36.81,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA025509977644497416a965e047f1ee.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/d5352fa4-a65f-11f1-bfad-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "崇偉南京雅緻電梯3房": [
+  {
+   "type": "apartment",
+   "area": 40.71,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190125450443646ae2f7e1a52c0.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/d71c3f9a-d703-11f1-83bb-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "雙敦小巨蛋敦北峰尚": [
+  {
+   "type": "apartment",
+   "area": 35.3,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190281562358066afd5fea19b28.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/36b527e8-e396-11f1-a9c2-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "⾃立新城邊間4房1樓": [
+  {
+   "type": "apartment",
+   "area": 45.62,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261902715018704346af3d98a90134.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/dc010d7d-de51-11f1-9ab3-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "龍⾨金華國北教⼤學區電梯4房": [
+  {
+   "type": "apartment",
+   "area": 38.31,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190151438901366acc9ba6b6ed8.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/c5f81c57-c683-11f1-968c-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "雙敦電梯四房車位": [
+  {
+   "type": "apartment",
+   "area": 52.66,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026039111643814906abe052d26ba1.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/15437d46-be1c-11f1-bb0a-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "南京微風公寓收租店面": [
+  {
+   "type": "office",
+   "area": 25.838,
+   "img": "https://cloudfps.hfcdn.com/v1/image/?key=NF58Ko5oaCv74sFiBZGZd5AbCWI7zDFznCsOuZhfAn51mX2UHXzMpzbFeH0PN_ADqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuvuDE3ieU7m7vt1GEps7FWGRbvllj1fnybJxPB_eh0mibn_xuG2pFwFKIji3F260JoWjl9eB8VSKBd9hk8aZg8MnUezEOQMv6Kl36yV3X2oJPVOMkMUvw-yDjDLIygfYDIO2l_YXPGQr925gg1d9mkG3RFRGXpmVP&width=1024&height=768",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/4fa3f8d9-4559-11f1-b190-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "信義安和A+美廈": [
+  {
+   "type": "apartment",
+   "area": 40.87,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261901116995878546abf517a42e89.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/39ada8ca-bea7-11f1-bb0a-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "龍門大苑露臺戶3房車": [
+  {
+   "type": "apartment",
+   "area": 39.29,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0260390217773314016afd40b24224d.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/36c8ce46-e396-11f1-a9c2-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "南京三民1樓庭院可停車": [
+  {
+   "type": "apartment",
+   "area": 44.62,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026039252860830586aa0f297c95a0.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/824c6d37-acc8-11f1-90b6-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "龍門大苑大三房車位": [
+  {
+   "type": "apartment",
+   "area": 47.95,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA025458177806788076afd35ad84270.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/36dd46b2-e396-11f1-a9c2-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "林口三井挑高收租店面": [
+  {
+   "type": "office",
+   "area": 90.88,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261902515142685896afe6814826c6.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/68369c4b-e49a-11f1-a9c2-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "雙捷小巨蛋光復北一樓金店面": [
+  {
+   "type": "office",
+   "area": 35.07,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA024737429624875276afec28140964.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/0b26fa70-e460-11f1-a9c2-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "富錦街美式庭院一樓": [
+  {
+   "type": "house",
+   "area": 36.163,
+   "img": "https://static.rakuya.com.tw/r1/n414/25/b4/32413414_1_b.jpeg?1762529718",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/edd8d945-d755-11f0-81ec-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "太平洋凱旋樓中樓": [
+  {
+   "type": "apartment",
+   "area": 146.53,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261901712955176006ad985bec3ef3.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/9554aaa4-ce5e-11f1-a726-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "濱江街大持份土地": [
+  {
+   "type": "apartment",
+   "area": 343.81,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA1251397614210103106a0186ce7c807.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/22e166d5-5d5a-11f1-be8e-0a84bab091bd",
    "badge": ""
   }
  ]
