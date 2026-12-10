@@ -712,14 +712,6 @@
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA02545841145777246868944a726d233.jpg"
  },
  {
-  "id": "e9e010ff-da27-11f1-83bb-0a84bab091bd",
-  "subject": "民生國中黃金三樓",
-  "town": "松山區",
-  "total": 2450,
-  "ping": 28.43,
-  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0240670111984689876aed8fe01f2a4.jpg"
- },
- {
   "id": "edbb64c5-bccb-11f1-bb0a-0a84bab091bd",
   "subject": "富錦綠蔭幸福三房",
   "town": "松山區",
@@ -766,6 +758,14 @@
   "total": 1788,
   "ping": 20.29,
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0260389618464794506a3b4ee847b0c.jpg"
+ },
+ {
+  "id": "f86932ef-f416-11f1-b91b-0a84bab091bd",
+  "subject": "雙敦華南花園別墅1樓",
+  "town": "松山區",
+  "total": 3800,
+  "ping": 50.68,
+  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA02546504824720976b18eafea28b1.jpg"
  },
  {
   "id": "fd1110ae-d4a7-11f1-b97d-0a84bab091bd",
