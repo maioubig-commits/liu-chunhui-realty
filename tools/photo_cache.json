@@ -1419,5 +1419,23 @@
    "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SXA009532",
    "badge": ""
   }
+ ],
+ "雙敦華南花園別墅1樓": [
+  {
+   "type": "apartment",
+   "area": 50.68,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA02546504824720976b18eafea28b1.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/f86932ef-f416-11f1-b91b-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "雙敦復源新城電梯4房": [
+  {
+   "type": "apartment",
+   "area": 41.14,
+   "img": "https://hq.houseol.com.tw/images/pictures/2593SXA010654a.jpg",
+   "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SXA010654",
+   "badge": ""
+  }
  ]
 }

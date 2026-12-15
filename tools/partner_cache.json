@@ -144,15 +144,6 @@
   "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SXA009493"
  },
  {
-  "id": "SXA009501",
-  "subject": "中崙新城庭院1樓",
-  "town": "松山區",
-  "total": 5760.0,
-  "ping": 45.75,
-  "img": "https://hq.houseol.com.tw/images/pictures/2593SXA009501a.jpg",
-  "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SXA009501"
- },
- {
   "id": "SXA009503",
   "subject": "台北光點邊間四房車",
   "town": "內湖區",
@@ -279,6 +270,15 @@
   "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SXA010654"
  },
  {
+  "id": "SXA010655",
+  "subject": "河岸景觀電梯三房車",
+  "town": "松山區",
+  "total": 3980.0,
+  "ping": 51.74,
+  "img": "https://hq.houseol.com.tw/images/pictures/2593SXA010655a.jpg",
+  "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SXA010655"
+ },
+ {
   "id": "SZA002208",
   "subject": "富錦街美式庭院一樓",
   "town": "松山區",
@@ -310,7 +310,7 @@
   "subject": "敦煌樓中樓",
   "town": "松山區",
   "total": 8150.0,
-  "ping": 70.48,
+  "ping": 68.71,
   "img": "https://hq.houseol.com.tw/images/pictures/2593SZA002566a.jpg",
   "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SZA002566"
  },
@@ -340,14 +340,5 @@
   "ping": 57.43,
   "img": "https://hq.houseol.com.tw/images/pictures/2593SZA002573a.jpg",
   "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SZA002573"
- },
- {
-  "id": "SZA002574",
-  "subject": "敦化林園名宅",
-  "town": "松山區",
-  "total": 5230.0,
-  "ping": 43.57,
-  "img": "https://hq.houseol.com.tw/images/pictures/2593SZA002574a.jpg",
-  "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SZA002574"
  }
 ]

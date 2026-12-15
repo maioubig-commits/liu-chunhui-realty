@@ -1,5 +1,13 @@
 [
  {
+  "id": "07ceec65-f5a9-11f1-b91b-0a84bab091bd",
+  "subject": "松江南京匯泰鴻精品小豪宅",
+  "town": "中山區",
+  "total": 2588,
+  "ping": 16.18,
+  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190306866444956b1ba8c79efff.jpg"
+ },
+ {
   "id": "0b26fa70-e460-11f1-a9c2-0a84bab091bd",
   "subject": "雙捷小巨蛋 光復北一樓金店面",
   "town": "松山區",
@@ -280,14 +288,6 @@
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA02479405141075051067f49fbf11ead.jpg"
  },
  {
-  "id": "28187891-5d5a-11f1-be8e-0a84bab091bd",
-  "subject": "秀朗方正三房",
-  "town": "永和區",
-  "total": 1450,
-  "ping": 26.19,
-  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0240671345317547667a4e82a1765.jpg"
- },
- {
   "id": "285df6dc-5d5a-11f1-be8e-0a84bab091bd",
   "subject": "民生稀有面寬一樓可停",
   "town": "松山區",
@@ -390,14 +390,6 @@
   "total": 3480,
   "ping": 31.38,
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026003165493107476a38ecdd9be89.jpg"
- },
- {
-  "id": "4a56d83a-b73d-11f1-a966-0a84bab091bd",
-  "subject": "撫遠街美妝一樓",
-  "town": "松山區",
-  "total": 2980,
-  "ping": 27.15,
-  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261900611350953266ab3833264b86.jpg"
  },
  {
   "id": "4aa8c6f3-cece-11f1-8ae9-0a84bab091bd",
