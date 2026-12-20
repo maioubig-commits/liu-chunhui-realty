@@ -32,7 +32,10 @@ NETLIFY_SITE = '15b58d8f-8b0f-4d9b-8beb-b0c5c16bc591'
 DEPLOY_FILES = ['index.html', 'style.css', 'script.js', 'agent-photo.jpg', 'logo-emblem.mp4',
                 'line-qr.png', 'og-image.jpg', 'robots.txt', 'sitemap.xml',
                 # 2026-11-13：LINE 官方帳號「筆記」自動回覆的電子書連結、Google OAuth 用的隱私權政策，漏傳會 404
-                'notes-house-for-children.pdf', 'privacy.html']
+                'notes-house-for-children.pdf', 'privacy.html',
+                # 2026-12-21：AEO／GEO 常見問答、找房筆記、給 AI 讀的摘要（由 tools/build_pages.py 產生），漏傳會被刪掉變 404
+                'faq.html', 'notes.html', 'note-keep-or-sell.html', 'note-sell-old-apartment.html',
+                'note-2027-tax-exemption.html', 'llms.txt']
 # launchd 的 PATH 很精簡，補上 homebrew
 os.environ['PATH'] = '/opt/homebrew/bin:/usr/local/bin:' + os.environ.get('PATH', '')
 

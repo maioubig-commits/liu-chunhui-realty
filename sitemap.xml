@@ -2,7 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://keen-zuccutto-a36833.netlify.app/</loc>
-    <lastmod>2026-09-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://keen-zuccutto-a36833.netlify.app/faq.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://keen-zuccutto-a36833.netlify.app/notes.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://keen-zuccutto-a36833.netlify.app/note-keep-or-sell.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://keen-zuccutto-a36833.netlify.app/note-sell-old-apartment.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://keen-zuccutto-a36833.netlify.app/note-2027-tax-exemption.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>
