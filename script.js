@@ -192,11 +192,8 @@ document.addEventListener('DOMContentLoaded', () => {
     { id: 188, type: 'office', title: '五股產業園區整棟企業總部', region: '新北市', district: '五股區', price: 168000, area: 2309.27, rooms: 0, baths: 0, floor: null, parking: 0, schoolElem: '', schoolJunior: '', badge: '', img: 'https://hq.houseol.com.tw/images/pictures/2593SXA009532a.jpg', link: 'https://master1995.com.tw/view/HouseInfo.aspx?keyid=SXA009532' },
   ];
 
-  const testimonials = [
-    { name: '陳先生', role: '首購族', text: '第一次買房完全沒經驗，經紀人非常有耐心地說明每個流程，最後用理想的價格買到滿意的房子。', avatar: 'https://ui-avatars.com/api/?name=陳&size=160&background=e8622c&color=fff&bold=true&font-size=0.5' },
-    { name: '林小姐', role: '換屋族', text: '賣舊屋買新屋一站搞定，估價精準、行銷曝光也很快，短短三週就成交，非常專業！', avatar: 'https://ui-avatars.com/api/?name=林&size=160&background=c94f1f&color=fff&bold=true&font-size=0.5' },
-    { name: '王先生', role: '投資客', text: '合作多次的房仲團隊，資訊透明、反應迅速，每次都能談到不錯的價格，值得信賴。', avatar: 'https://ui-avatars.com/api/?name=王&size=160&background=1a1a1a&color=fff&bold=true&font-size=0.5' },
-  ];
+  // 2026-12-21：拿掉網站範本內建的假評價；之後有真實客戶同意刊登的評價再放回來（首頁也要加回區塊）
+  const testimonials = [];
 
   const typeLabel = { house: '公寓', apartment: '電梯大樓', office: '店面/辦公' };
 
@@ -401,6 +398,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const track = document.getElementById('testimonial-track');
   const dotsWrap = document.getElementById('testimonial-dots');
 
+  if (track && dotsWrap && testimonials.length) {
   track.innerHTML = testimonials.map(t => `
     <div class="testimonial-card">
       <div class="testimonial-stars">★★★★★</div>
@@ -423,6 +421,7 @@ document.addEventListener('DOMContentLoaded', () => {
     dotsWrap.querySelectorAll('button').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
   });
+  }
 
   /* ---------- Reveal on scroll ---------- */
   const revealTargets = document.querySelectorAll('.listing-card, .service-card, .testimonial-card');
