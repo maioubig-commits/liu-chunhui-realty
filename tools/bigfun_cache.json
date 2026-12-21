@@ -24,6 +24,14 @@
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026039086733079086b03fcd843755.jpg"
  },
  {
+  "id": "0f9745e9-fa60-11f1-b91b-0a84bab091bd",
+  "subject": "三創爵鼎邊間",
+  "town": "大安區",
+  "total": 2658,
+  "ping": 20.81,
+  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261904314416578156b23402c7922d.jpg"
+ },
+ {
   "id": "15437d46-be1c-11f1-bb0a-0a84bab091bd",
   "subject": "雙敦電梯四房車位",
   "town": "松山區",
@@ -320,6 +328,14 @@
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0254650510912482146aec22c60a4d9.jpg"
  },
  {
+  "id": "2db2ccbc-f909-11f1-b91b-0a84bab091bd",
+  "subject": "研究院九如公園頂家",
+  "town": "南港區",
+  "total": 1280,
+  "ping": 28.08,
+  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190407110292286b21103f25be6.jpg"
+ },
+ {
   "id": "3584a50f-cd07-11f1-a726-0a84bab091bd",
   "subject": "超激推！精選大安雙捷富貴美妝宅",
   "town": "大安區",
@@ -398,6 +414,22 @@
   "total": 1168,
   "ping": 13.16,
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190245967797046ad9d7315b686.jpg"
+ },
+ {
+  "id": "4c3b9e4c-f998-11f1-b91b-0a84bab091bd",
+  "subject": "湖閱天琴高樓景觀雙車",
+  "town": "內湖區",
+  "total": 8800,
+  "ping": 99.82,
+  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0260388718021112216b22241c3ea2e.jpg"
+ },
+ {
+  "id": "4c529236-f998-11f1-b91b-0a84bab091bd",
+  "subject": "太平洋凱旋樓中樓",
+  "town": "信義區",
+  "total": 15888,
+  "ping": 146.53,
+  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0255099812955176006ad985bec3ef3.jpg"
  },
  {
   "id": "4fa3f8d9-4559-11f1-b190-0a84bab091bd",
@@ -528,14 +560,6 @@
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026038869029889776a61a85d1b167.jpg"
  },
  {
-  "id": "9554aaa4-ce5e-11f1-a726-0a84bab091bd",
-  "subject": "太平洋凱旋樓中樓",
-  "town": "信義區",
-  "total": 15888,
-  "ping": 146.53,
-  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261901712955176006ad985bec3ef3.jpg"
- },
- {
   "id": "98074320-9385-11f1-92cf-0a84bab091bd",
   "subject": "捷運綠蔭大三房坡平車",
   "town": "松山區",
@@ -632,8 +656,16 @@
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA02603918922397796a7037f629ecd.jpg"
  },
  {
+  "id": "d290ecdd-fb28-11f1-b91b-0a84bab091bd",
+  "subject": "民生社區精裝低總美廈",
+  "town": "松山區",
+  "total": 1550,
+  "ping": 15.59,
+  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190454947310256b24c241e6a58.jpg"
+ },
+ {
   "id": "d5352fa4-a65f-11f1-bfad-0a84bab091bd",
-  "subject": "「獨家專任」公教區講究質感二樓",
+  "subject": "公教區講究質感二樓",
   "town": "松山區",
   "total": 3800,
   "ping": 36.81,
@@ -659,7 +691,7 @@
   "id": "d71c3f9a-d703-11f1-83bb-0a84bab091bd",
   "subject": "崇偉南京雅緻電梯3房",
   "town": "松山區",
-  "total": 4180,
+  "total": 3980,
   "ping": 40.71,
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190125450443646ae2f7e1a52c0.jpg"
  },
@@ -766,5 +798,21 @@
   "total": 3398,
   "ping": 38.66,
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026003338352804146a02a0aaf17bc.jpg"
+ },
+ {
+  "id": "ff8e3564-f8cd-11f1-b91b-0a84bab091bd",
+  "subject": "愛琴海朝馬路大套房",
+  "town": "松山區",
+  "total": 1408,
+  "ping": 12.56,
+  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA025458545074713446b20a595b12ed.jpg"
+ },
+ {
+  "id": "ff9fd708-f8cd-11f1-b91b-0a84bab091bd",
+  "subject": "民生富錦邊間三樓",
+  "town": "松山區",
+  "total": 2988,
+  "ping": 32.72,
+  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA025510034147678376b1f95f87e938.jpg"
  }
 ]
