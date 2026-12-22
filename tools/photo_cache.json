@@ -1112,6 +1112,13 @@
    "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261901712955176006ad985bec3ef3.jpg",
    "link": "https://www.ibigfun.com/pages/house/0927066512/9554aaa4-ce5e-11f1-a726-0a84bab091bd",
    "badge": ""
+  },
+  {
+   "type": "apartment",
+   "area": 146.53,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0255099812955176006ad985bec3ef3.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/4c529236-f998-11f1-b91b-0a84bab091bd",
+   "badge": ""
   }
  ],
  "濱江街大持份土地": [
@@ -1453,6 +1460,87 @@
    "area": 51.74,
    "img": "https://hq.houseol.com.tw/images/pictures/2593SXA010655a.jpg",
    "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SXA010655",
+   "badge": ""
+  }
+ ],
+ "研究院九如公園頂加": [
+  {
+   "type": "apartment",
+   "area": 28.08,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190407110292286b21103f25be6.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/2db2ccbc-f909-11f1-b91b-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "愛琴海朝馬路大套房": [
+  {
+   "type": "apartment",
+   "area": 12.56,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA025458545074713446b20a595b12ed.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/ff8e3564-f8cd-11f1-b91b-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "民生社區精裝低總美廈": [
+  {
+   "type": "apartment",
+   "area": 15.59,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026190454947310256b24c241e6a58.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/d290ecdd-fb28-11f1-b91b-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "專任區公所捷運公寓三樓": [
+  {
+   "type": "house",
+   "area": 37.78,
+   "img": "https://hq.houseol.com.tw/images/pictures/2593SZA002248a.jpg",
+   "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SZA002248",
+   "badge": ""
+  }
+ ],
+ "三創爵鼎邊間": [
+  {
+   "type": "apartment",
+   "area": 20.81,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0261904314416578156b23402c7922d.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/0f9745e9-fa60-11f1-b91b-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "民生富錦邊間三樓": [
+  {
+   "type": "house",
+   "area": 32.72,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA025510034147678376b1f95f87e938.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/ff9fd708-f8cd-11f1-b91b-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "公教區講究質感二樓": [
+  {
+   "type": "house",
+   "area": 36.81,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA025509977644497416a965e047f1ee.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/d5352fa4-a65f-11f1-bfad-0a84bab091bd",
+   "badge": ""
+  }
+ ],
+ "名人VIEW世界": [
+  {
+   "type": "apartment",
+   "area": 45.29,
+   "img": "https://hq.houseol.com.tw/images/pictures/2593SXA009548a.jpg",
+   "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SXA009548",
+   "badge": ""
+  }
+ ],
+ "湖閱天琴高樓景觀雙車台屋產編:281": [
+  {
+   "type": "apartment",
+   "area": 99.82,
+   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0260388718021112216b22241c3ea2e.jpg",
+   "link": "https://www.ibigfun.com/pages/house/0927066512/4c3b9e4c-f998-11f1-b91b-0a84bab091bd",
    "badge": ""
   }
  ]
