@@ -99,6 +99,15 @@
   "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SXA009471"
  },
  {
+  "id": "SXA009476",
+  "subject": "敦北南京全新高樓4房車",
+  "town": "松山區",
+  "total": 9688.0,
+  "ping": 61.18,
+  "img": "https://hq.houseol.com.tw/images/pictures/2593SXA009476a.jpg",
+  "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SXA009476"
+ },
+ {
   "id": "SXA009483",
   "subject": "宜蘭壯圍新南．稻香莊園",
   "town": "壯圍鄉",
@@ -358,5 +367,14 @@
   "ping": 57.43,
   "img": "https://hq.houseol.com.tw/images/pictures/2593SZA002573a.jpg",
   "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SZA002573"
+ },
+ {
+  "id": "SZA002575",
+  "subject": "小巨蛋生活圈輕鬆成家",
+  "town": "松山區",
+  "total": 1938.0,
+  "ping": 17.63,
+  "img": "https://hq.houseol.com.tw/images/pictures/2593SZA002575a.jpg",
+  "link": "https://master1995.com.tw/view/HouseInfo.aspx?keyid=SZA002575"
  }
 ]

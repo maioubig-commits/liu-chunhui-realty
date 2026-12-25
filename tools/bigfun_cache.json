@@ -192,14 +192,6 @@
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0254648049317009369772445633c9.jpg"
  },
  {
-  "id": "24ec1815-5d5a-11f1-be8e-0a84bab091bd",
-  "subject": "復北民生面寬收租金店",
-  "town": "松山區",
-  "total": 4599,
-  "ping": 31.4,
-  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA021031101810701106618b835700c39.jpg"
- },
- {
   "id": "252e7aec-5d5a-11f1-be8e-0a84bab091bd",
   "subject": "松江低總美套房",
   "town": "中山區",
@@ -262,14 +254,6 @@
   "total": 9999,
   "ping": 19.69,
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA025285341032160653688072a10f71f.jpg"
- },
- {
-  "id": "272ccb1d-5d5a-11f1-be8e-0a84bab091bd",
-  "subject": "三民高中捷運美妝4房",
-  "town": "蘆洲區",
-  "total": 2488,
-  "ping": 48.83,
-  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA025285271068359947686c95105faf7.jpg"
  },
  {
   "id": "27710bff-5d5a-11f1-be8e-0a84bab091bd",
@@ -432,12 +416,28 @@
   "img": "https://cloudfps.hfcdn.com/v1/image/?key=NF58Ko5oaCv74sFiBZGZd5AbCWI7zDFznCsOuZhfAn51mX2UHXzMpzbFeH0PN_ADqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuvuDE3ieU7m7vt1GEps7FWGRbvllj1fnybJxPB_eh0mibn_xuG2pFwFKIji3F260JoWjl9eB8VSKBd9hk8aZg8MnUezEOQMv6Kl36yV3X2oJPVOMkMUvw-yDjDLIygfYDIO2l_YXPGQr925gg1d9mkG3RFRGXpmVP&width=1024&height=768"
  },
  {
+  "id": "57acf266-ffe0-11f1-b91b-0a84bab091bd",
+  "subject": "都峰苑邊間高樓景觀屋+車位",
+  "town": "新莊區",
+  "total": 2980,
+  "ping": 50.38,
+  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA026039076553398766b2cadf410eb7.jpg"
+ },
+ {
   "id": "58052b29-973f-11ef-8983-0a84bab091bd",
   "subject": "南京三民金店",
   "town": "松山區",
   "total": 9588,
   "ping": 47.96,
   "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA0241172214645536586721f83360f42.jpg"
+ },
+ {
+  "id": "622e5795-fe4f-11f1-b91b-0a84bab091bd",
+  "subject": "敦北璞園樸園四房露台戶+車位",
+  "town": "松山區",
+  "total": 11988,
+  "ping": 76.45,
+  "img": "https://img.twhg.com.tw/admin/images/OB01/TAC9/TA025510029800120466b29e06987734.jpg"
  },
  {
   "id": "62ac4827-e784-11f1-b91b-0a84bab091bd",
